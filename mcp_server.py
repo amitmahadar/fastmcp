@@ -1,6 +1,6 @@
 from fastmcp import FastMCP
 
-mcp = FastMCP("My MCP Server")
+mcp = FastMCP("avmahadar MCP Server")
 
 @mcp.tool
 def greet(name: str) -> str:
